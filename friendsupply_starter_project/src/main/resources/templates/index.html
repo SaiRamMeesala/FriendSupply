@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><title>FriendSupply</title></head>
+<body>
+<h1>Welcome to FriendSupply</h1>
+<table>
+  <tr><th>Name</th><th>Type</th><th>Price ₹/kg</th></tr>
+  <tr th:each="p : ${products}">
+    <td th:text="${p.name}"></td>
+    <td th:text="${p.type}"></td>
+    <td th:text="${p.pricePerKg}"></td>
+  </tr>
+</table>
+</body>
+</html>
